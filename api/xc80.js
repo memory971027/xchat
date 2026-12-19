@@ -70,7 +70,7 @@ exports.handler = async (event, context) => {
 			code: 0,
 			data: {
 				"updateVersionTip": "适配微信8.0.80成功，请点击重启",
-				"configId": 3,
+				"configId": 5,
 				"avatarUtilConfig": {
 					"singleInstanceEnumClass": "qq1.t",
 					"showAvatarMethodName": "Dg",
